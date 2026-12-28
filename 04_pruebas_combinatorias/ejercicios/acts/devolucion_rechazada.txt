@@ -1,0 +1,14 @@
+[System]
+Name: devolucion_rechazada
+
+[Parameter]
+dias (int): 14, 15, 30, 31, 1095, 1096
+abierto (boolean): true, false
+personalizado (boolean): true, false
+socio (boolean): true, false
+defectuoso (boolean): true, false
+
+[Constraint]
+!(abierto = false && personalizado = false && dias <= 14)
+!(socio = true && personalizado = false && dias <= 30)
+!(defectuoso = true && dias <= 1095)

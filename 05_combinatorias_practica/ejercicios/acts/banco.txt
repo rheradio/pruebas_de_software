@@ -1,0 +1,10 @@
+[System]
+Name: banco
+
+[Parameter]
+modo_oscuro (boolean): true, false
+avisos (boolean): true, false
+letra_grande (boolean): true, false
+ahorro_datos (boolean): true, false
+desbloqueo (enum): huella, cara, pin, ninguno
+tarjeta (enum): credito, debito, ninguna

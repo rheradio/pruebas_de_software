@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Matrícula</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+  <h1>Matrícula en el curso</h1>
+  {% if avisos %}<p class="aviso" role="alert">{{ avisos | join(". ") }}</p>{% endif %}
+  <form action="{{ url_for('matricula') }}" method="post">
+    <label for="modalidad">Modalidad</label>
+    <select id="modalidad" name="modalidad">
+      <option value="presencial">Presencial</option>
+      <option value="mixta">Mixta</option>
+      <option value="en_linea">En línea</option>
+    </select>
+
+    <label for="sede">Sede</label>
+    <select id="sede" name="sede">
+      <option value="">Elija una sede</option>
+      <option>Madrid</option><option>Barcelona</option><option>Valencia</option><option>Sevilla</option>
+    </select>
+
+    <label for="manual">Manual impreso</label>
+    <input id="manual" name="manual" type="checkbox">
+    <label for="certificado">Certificado</label>
+    <input id="certificado" name="certificado" type="checkbox">
+    <label for="correo">Envío por correo</label>
+    <input id="correo" name="correo" type="checkbox">
+    <label for="domicilio">Envío a domicilio</label>
+    <input id="domicilio" name="domicilio" type="checkbox">
+    <label for="urgente">Envío urgente</label>
+    <input id="urgente" name="urgente" type="checkbox">
+
+    <button>Matricularse</button>
+  </form>
+  <script>
+    const modalidad = document.getElementById("modalidad");
+    const sede = document.getElementById("sede");
+    modalidad.addEventListener("change", () => {
+      const enLinea = modalidad.value === "en_linea";
+      sede.style.visibility = enLinea ? "hidden" : "visible";
+      if (enLinea) sede.value = "";
+    });
+  </script>
+</body>
+</html>

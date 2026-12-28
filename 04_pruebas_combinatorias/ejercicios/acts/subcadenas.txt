@@ -1,0 +1,15 @@
+[System]
+Name: subcadenas
+
+[Parameter]
+veces (int): 0, 1, 2, 3
+contenido (enum): vacio, letra, frase
+marcas (enum): distintas, iguales
+longitud_marca (int): 1, 2
+antes (boolean): true, false
+entre (boolean): true, false
+despues (boolean): true, false
+
+[Constraint]
+veces = 0 => contenido = "vacio"
+veces < 2 => entre = false

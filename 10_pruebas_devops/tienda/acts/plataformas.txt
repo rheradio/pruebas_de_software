@@ -1,0 +1,7 @@
+[System]
+Name: plataformas
+
+[Parameter]
+sistema (enum): ubuntu, windows, macos
+python (enum): v312, v313, v314, v315
+navegador (enum): chromium, firefox, webkit

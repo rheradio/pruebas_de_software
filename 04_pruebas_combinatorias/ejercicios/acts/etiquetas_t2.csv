@@ -1,0 +1,32 @@
+# ACTS Test Suite Generation: Sun Dec 27 16:11:00 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 2
+# Number of parameters: 5
+# Maximum number of values per parameter: 6
+# Number of configurations: 23
+# ****************************************************
+texto,tipografia,color,icono,cantidad
+t1,recta,negro,false,96
+t1,cursiva,blanco,true,48
+t1,redonda,negro,true,96
+t1,infantil,blanco,false,48
+t20,recta,blanco,true,96
+t20,cursiva,negro,false,48
+t20,redonda,blanco,false,48
+t20,infantil,negro,true,96
+t25,recta,blanco,false,48
+t25,cursiva,negro,true,96
+t25,redonda,negro,false,48
+t25,infantil,negro,false,48
+t30,recta,blanco,false,48
+t30,cursiva,negro,false,96
+t30,infantil,blanco,false,96
+enie,recta,blanco,true,48
+enie,cursiva,negro,false,96
+enie,redonda,blanco,true,48
+enie,infantil,negro,false,96
+tilde,recta,blanco,true,48
+tilde,cursiva,negro,false,96
+tilde,redonda,negro,true,96
+tilde,infantil,blanco,true,48

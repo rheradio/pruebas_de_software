@@ -1,0 +1,10 @@
+[System]
+Name: banco_cara_primero
+
+[Parameter]
+modo_oscuro (boolean): true, false
+avisos (boolean): true, false
+letra_grande (boolean): true, false
+ahorro_datos (boolean): true, false
+desbloqueo (enum): cara, huella, pin, ninguno
+tarjeta (enum): credito, debito, ninguna

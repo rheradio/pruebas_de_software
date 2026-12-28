@@ -1,0 +1,25 @@
+[System]
+Name: reglas
+
+[Parameter]
+campo1 (enum): comodin, valor
+campo2 (enum): comodin, valor
+campo3 (enum): comodin, valor
+campo4 (enum): comodin, valor
+campo5 (enum): comodin, valor
+campo6 (enum): comodin, valor
+campo7 (enum): comodin, valor
+campo8 (enum): comodin, valor
+campo9 (enum): comodin, valor
+campo10 (enum): comodin, valor
+campo11 (enum): comodin, valor
+campo12 (enum): comodin, valor
+campo13 (enum): comodin, valor
+campo14 (enum): comodin, valor
+campo15 (enum): comodin, valor
+campo16 (enum): comodin, valor
+campo17 (enum): comodin, valor
+campo18 (enum): comodin, valor
+campo19 (enum): comodin, valor
+campo20 (enum): comodin, valor
+campo21 (enum): comodin, valor

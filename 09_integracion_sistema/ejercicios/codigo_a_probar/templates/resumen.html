@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Resumen de la matrícula</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+  <h1>Resumen de la matrícula</h1>
+  <p>Modalidad: <span data-testid="modalidad">{{ modalidad }}</span></p>
+  <p>Sede: <span data-testid="sede">{{ sede }}</span></p>
+  <p>Opciones: <span data-testid="opciones">{{ opciones | join(", ") or "ninguna" }}</span></p>
+  <p>Precio: {{ precio }} €</p>
+</body>
+</html>

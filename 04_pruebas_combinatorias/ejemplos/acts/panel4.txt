@@ -1,0 +1,8 @@
+[System]
+Name: panel
+
+[Parameter]
+A (int): 0, 1
+B (int): 0, 1
+C (int): 0, 1
+D (int): 0, 1

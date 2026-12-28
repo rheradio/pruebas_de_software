@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+
+# Ficheros que generan Python, pytest, hypothesis, coverage y pytest-gremlins
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+/*/*/coverage/
+.gremlins_cache/
+*.mdc
+pedidos.csv
+test-results/
+.testmondata*

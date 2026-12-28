@@ -1,0 +1,17 @@
+name: pruebas
+on: push
+jobs:
+  tienda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: ruff check --select F,B
+      - run: pytest -m humo
+      - run: pytest -m "not navegador" --cov=codigo_a_probar --cov-fail-under=80
+      - run: pip-audit -r requirements.txt
+      - run: playwright install --with-deps chromium
+      - run: pytest -m navegador

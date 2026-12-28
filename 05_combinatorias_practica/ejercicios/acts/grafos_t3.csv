@@ -1,0 +1,30 @@
+# ACTS Test Suite Generation: Sun Dec 27 19:18:50 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 3
+# Number of parameters: 10
+# Maximum number of values per parameter: 3
+# Number of configurations: 21
+# ****************************************************
+tipo,pesos,busqueda,numeracion,conexas,fuertemente_conexas,ciclos,prim,kruskal,camino_minimo
+dirigido,true,profundidad,true,false,true,true,false,false,false
+dirigido,false,profundidad,false,false,false,true,false,false,false
+no_dirigido,true,profundidad,false,true,false,false,false,false,false
+no_dirigido,false,profundidad,true,true,false,true,false,false,false
+dirigido,true,anchura,true,false,false,false,false,false,false
+dirigido,false,anchura,true,false,false,false,false,false,false
+no_dirigido,true,anchura,false,true,false,false,false,false,false
+no_dirigido,false,anchura,false,true,false,false,false,false,false
+dirigido,true,ninguna,false,false,false,false,false,false,true
+no_dirigido,true,ninguna,false,false,false,false,true,true,false
+no_dirigido,true,anchura,true,true,false,false,false,false,false
+no_dirigido,false,profundidad,true,false,false,false,false,false,false
+no_dirigido,false,anchura,true,false,false,false,false,false,false
+dirigido,false,profundidad,false,false,true,false,false,false,false
+dirigido,false,profundidad,true,false,true,true,false,false,false
+dirigido,true,profundidad,false,false,true,true,false,false,false
+dirigido,true,profundidad,true,false,true,false,false,false,false
+no_dirigido,true,profundidad,false,true,false,true,false,false,false
+no_dirigido,true,profundidad,false,false,false,true,false,false,false
+no_dirigido,true,ninguna,false,false,false,false,false,true,false
+no_dirigido,true,ninguna,false,false,false,false,true,false,false

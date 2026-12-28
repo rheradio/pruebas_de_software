@@ -1,0 +1,21 @@
+# ACTS Test Suite Generation: Mon Dec 28 11:13:09 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 2
+# Number of parameters: 3
+# Maximum number of values per parameter: 4
+# Number of configurations: 12
+# ****************************************************
+sistema,python,navegador
+ubuntu,v312,firefox
+windows,v312,webkit
+macos,v312,chromium
+ubuntu,v313,webkit
+windows,v313,chromium
+macos,v313,firefox
+ubuntu,v314,chromium
+windows,v314,firefox
+macos,v314,webkit
+ubuntu,v315,chromium
+windows,v315,firefox
+macos,v315,webkit

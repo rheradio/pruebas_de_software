@@ -1,0 +1,18 @@
+name: noche
+on:
+  schedule:
+    - cron: "0 3 * * *"
+jobs:
+  plataformas:
+    strategy:
+      matrix:
+        sistema: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.12", "3.13", "3.14", "3.15"]
+    runs-on: ${{ matrix.sistema }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -r requirements.txt
+      - run: pytest -m "not navegador" --hypothesis-profile=noche

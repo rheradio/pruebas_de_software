@@ -1,0 +1,38 @@
+[System]
+Name: panel
+
+[Parameter]
+I1 (int): 0, 1
+I2 (int): 0, 1
+I3 (int): 0, 1
+I4 (int): 0, 1
+I5 (int): 0, 1
+I6 (int): 0, 1
+I7 (int): 0, 1
+I8 (int): 0, 1
+I9 (int): 0, 1
+I10 (int): 0, 1
+I11 (int): 0, 1
+I12 (int): 0, 1
+I13 (int): 0, 1
+I14 (int): 0, 1
+I15 (int): 0, 1
+I16 (int): 0, 1
+I17 (int): 0, 1
+I18 (int): 0, 1
+I19 (int): 0, 1
+I20 (int): 0, 1
+I21 (int): 0, 1
+I22 (int): 0, 1
+I23 (int): 0, 1
+I24 (int): 0, 1
+I25 (int): 0, 1
+I26 (int): 0, 1
+I27 (int): 0, 1
+I28 (int): 0, 1
+I29 (int): 0, 1
+I30 (int): 0, 1
+I31 (int): 0, 1
+I32 (int): 0, 1
+I33 (int): 0, 1
+I34 (int): 0, 1

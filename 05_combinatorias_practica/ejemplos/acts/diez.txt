@@ -1,0 +1,14 @@
+[System]
+Name: diez
+
+[Parameter]
+p1 (int): 1, 2, 3, 4
+p2 (int): 1, 2, 3, 4
+p3 (int): 1, 2, 3, 4
+p4 (int): 1, 2, 3, 4
+p5 (int): 1, 2, 3, 4
+p6 (int): 1, 2, 3, 4
+p7 (int): 1, 2, 3, 4
+p8 (int): 1, 2, 3, 4
+p9 (int): 1, 2, 3, 4
+p10 (int): 1, 2, 3, 4

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Su pedido</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+  <h1>Su pedido</h1>
+  <p>Imprimiremos {{ etiquetas | length }} etiquetas como esta:</p>
+  <p class="etiqueta {{ datos.color }} {{ datos.tipografia }}">
+    {% if datos.icono %}★{% endif %}
+    <span data-testid="texto">{{ etiquetas[0].texto }}</span>
+  </p>
+</body>
+</html>

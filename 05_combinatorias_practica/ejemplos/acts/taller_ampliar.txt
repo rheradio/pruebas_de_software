@@ -1,0 +1,18 @@
+[System]
+Name: taller
+
+[Parameter]
+sistema (enum): windows, macos, linux
+pedidos (enum): fichero, mysql, postgresql
+impresora (enum): laser, termica
+conexion (enum): usb, red
+procesador (enum): intel, arm
+
+[Test Set]
+sistema,pedidos,impresora,conexion,procesador
+windows,mysql,laser,red,intel
+windows,mysql,laser,usb,intel
+windows,postgresql,laser,red,intel
+macos,fichero,laser,usb,arm
+linux,mysql,laser,red,intel
+linux,fichero,termica,usb,intel

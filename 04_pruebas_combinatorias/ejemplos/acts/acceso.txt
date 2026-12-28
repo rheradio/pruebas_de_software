@@ -1,0 +1,10 @@
+[System]
+Name: acceso
+
+[Parameter]
+empleado (boolean): true, false
+minuto (int): 0, 539, 540, 1020, 1021, 1439
+dia (int): 1, 5, 6, 7
+codigo (boolean): true, false
+auditor (boolean): true, false
+

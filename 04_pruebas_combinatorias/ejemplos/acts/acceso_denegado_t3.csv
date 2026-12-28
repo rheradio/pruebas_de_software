@@ -1,0 +1,61 @@
+# ACTS Test Suite Generation: Sun Dec 27 15:57:44 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 3
+# Number of parameters: 5
+# Maximum number of values per parameter: 6
+# Number of configurations: 52
+# ****************************************************
+empleado,minuto,dia,codigo,auditor
+true,0,1,false,true
+false,0,1,true,false
+true,0,5,false,false
+false,0,5,true,true
+true,0,6,false,true
+false,0,6,true,false
+true,0,7,false,true
+false,0,7,true,false
+true,539,1,false,false
+false,539,1,true,true
+true,539,5,false,true
+false,539,5,false,false
+true,539,6,false,false
+false,539,6,true,true
+true,539,7,false,false
+false,539,7,true,true
+false,540,1,false,false
+false,540,5,true,false
+true,540,6,false,false
+false,540,6,true,false
+true,540,7,false,false
+false,540,7,true,false
+false,1020,1,true,false
+false,1020,5,false,false
+true,1020,6,false,false
+false,1020,6,true,false
+true,1020,7,false,false
+false,1020,7,true,false
+true,1021,1,false,true
+false,1021,1,true,false
+true,1021,5,false,false
+false,1021,5,true,true
+true,1021,6,false,true
+false,1021,6,false,true
+true,1021,7,false,true
+false,1021,7,true,false
+true,1439,1,false,true
+false,1439,1,true,false
+true,1439,5,false,false
+false,1439,5,true,true
+true,1439,6,false,true
+false,1439,6,true,false
+true,1439,7,false,true
+false,1439,7,false,false
+false,0,5,false,false
+false,540,1,true,false
+false,539,5,true,false
+false,1020,5,true,false
+false,1021,6,true,false
+false,1439,7,true,true
+false,1020,1,false,false
+false,540,5,false,false

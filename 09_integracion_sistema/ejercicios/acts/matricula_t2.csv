@@ -1,0 +1,22 @@
+# ACTS Test Suite Generation: Sun Dec 27 16:11:14 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 2
+# Number of parameters: 7
+# Maximum number of values per parameter: 5
+# Number of configurations: 13
+# ****************************************************
+modalidad,sede,manual,certificado,correo,domicilio,urgente
+en_linea,ninguna,false,false,false,false,false
+presencial,Madrid,true,true,true,true,true
+mixta,Madrid,false,false,true,false,false
+presencial,Barcelona,false,true,true,false,false
+mixta,Barcelona,true,false,false,true,true
+presencial,Valencia,true,false,false,false,true
+mixta,Valencia,false,true,true,false,false
+presencial,Sevilla,true,true,true,true,false
+mixta,Sevilla,false,false,false,false,false
+en_linea,ninguna,true,true,true,true,true
+mixta,Madrid,false,false,false,false,false
+mixta,Valencia,true,true,true,true,false
+presencial,Sevilla,true,true,true,true,true

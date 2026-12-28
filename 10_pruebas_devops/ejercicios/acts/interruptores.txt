@@ -1,0 +1,12 @@
+[System]
+Name: interruptores
+
+[Parameter]
+i1 (boolean): true, false
+i2 (boolean): true, false
+i3 (boolean): true, false
+i4 (boolean): true, false
+i5 (boolean): true, false
+i6 (boolean): true, false
+i7 (boolean): true, false
+i8 (boolean): true, false

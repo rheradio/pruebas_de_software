@@ -1,0 +1,11 @@
+# ACTS Test Suite Generation: Sun Dec 27 22:20:47 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 1
+# Number of parameters: 21
+# Maximum number of values per parameter: 2
+# Number of configurations: 2
+# ****************************************************
+campo1,campo2,campo3,campo4,campo5,campo6,campo7,campo8,campo9,campo10,campo11,campo12,campo13,campo14,campo15,campo16,campo17,campo18,campo19,campo20,campo21
+comodin,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor,valor
+valor,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin,comodin

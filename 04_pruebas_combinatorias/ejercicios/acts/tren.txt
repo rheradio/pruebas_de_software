@@ -1,0 +1,13 @@
+[System]
+Name: tren
+
+[Parameter]
+tarifa (enum): basica, flexible, premium
+dias (int): 0, 1, 60
+asiento (enum): asignado, elegido
+mascota (boolean): true, false
+
+[Constraint]
+tarifa = "basica" => asiento = "asignado"
+dias = 0 => tarifa = "premium"
+mascota = true => asiento = "elegido"

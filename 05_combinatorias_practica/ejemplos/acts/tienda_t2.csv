@@ -1,0 +1,17 @@
+# ACTS Test Suite Generation: Sun Dec 27 19:17:03 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 2
+# Number of parameters: 6
+# Maximum number of values per parameter: 3
+# Number of configurations: 8
+# ****************************************************
+envio,tarjeta,transferencia,movil,vista_previa,cupones
+propio,false,false,true,ninguna,false
+mensajeria,true,true,false,ninguna,true
+propio,true,false,false,plana,false
+mensajeria,false,true,true,plana,false
+propio,true,true,true,tres_d,true
+mensajeria,false,false,true,tres_d,false
+propio,false,true,false,tres_d,false
+propio,true,false,true,plana,true

@@ -1,0 +1,7 @@
+sistema,pedidos,impresora,conexion,procesador
+windows,mysql,laser,red,intel
+windows,mysql,laser,usb,intel
+windows,postgresql,laser,red,intel
+macos,fichero,laser,usb,arm
+linux,mysql,laser,red,intel
+linux,fichero,termica,usb,intel

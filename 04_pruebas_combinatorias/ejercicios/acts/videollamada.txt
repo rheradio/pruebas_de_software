@@ -1,0 +1,8 @@
+[System]
+Name: videollamada
+
+[Parameter]
+dispositivo (enum): ordenador, tableta, movil
+subtitulos (enum): no, si
+red (enum): lenta, rapida
+grabacion (enum): no, si

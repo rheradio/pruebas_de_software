@@ -1,0 +1,23 @@
+[System]
+Name: grafos
+
+[Parameter]
+tipo (enum): dirigido, no_dirigido
+pesos (boolean): true, false
+busqueda (enum): profundidad, anchura, ninguna
+numeracion (boolean): true, false
+conexas (boolean): true, false
+fuertemente_conexas (boolean): true, false
+ciclos (boolean): true, false
+prim (boolean): true, false
+kruskal (boolean): true, false
+camino_minimo (boolean): true, false
+
+[Constraint]
+numeracion || conexas || fuertemente_conexas || ciclos || prim || kruskal || camino_minimo
+numeracion => busqueda != "ninguna"
+conexas => tipo = "no_dirigido" && busqueda != "ninguna"
+fuertemente_conexas => tipo = "dirigido" && busqueda = "profundidad"
+ciclos => busqueda = "profundidad"
+prim || kruskal => tipo = "no_dirigido" && pesos && busqueda = "ninguna"
+camino_minimo => tipo = "dirigido" && pesos && busqueda = "ninguna"

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Etiquetas para la ropa</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+  <h1>Cree sus etiquetas para la ropa</h1>
+  {% if aviso %}<p class="aviso" role="alert">{{ aviso }}</p>{% endif %}
+  <form action="{{ url_for('pedido') }}" method="post">
+    <label for="texto">Texto</label>
+    <input id="texto" name="texto" maxlength="{{ maximo }}" required>
+
+    <label for="tipografia">Tipografía</label>
+    <select id="tipografia" name="tipografia">
+      <option>recta</option><option>cursiva</option><option>redonda</option><option>infantil</option>
+    </select>
+
+    <label for="color">Color</label>
+    <select id="color" name="color">
+      <option>blanco</option><option>negro</option>
+    </select>
+
+    <label for="icono">Con icono</label>
+    <input id="icono" name="icono" type="checkbox">
+
+    <label for="cantidad">Cantidad</label>
+    <select id="cantidad" name="cantidad">
+      <option>48</option><option>96</option>
+    </select>
+
+    <button>Comprar</button>
+  </form>
+</body>
+</html>

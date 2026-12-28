@@ -1,0 +1,16 @@
+[System]
+Name: matricula
+
+[Parameter]
+modalidad (enum): presencial, en_linea, mixta
+sede (enum): ninguna, Madrid, Barcelona, Valencia, Sevilla
+manual (boolean): true, false
+certificado (boolean): true, false
+correo (boolean): true, false
+domicilio (boolean): true, false
+urgente (boolean): true, false
+
+[Constraint]
+modalidad = "en_linea" => sede = "ninguna"
+correo = true => certificado = true
+(domicilio = true || urgente = true) => manual = true

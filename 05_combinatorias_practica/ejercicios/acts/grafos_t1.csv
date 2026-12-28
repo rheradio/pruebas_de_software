@@ -1,0 +1,15 @@
+# ACTS Test Suite Generation: Sun Dec 27 19:18:50 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 1
+# Number of parameters: 10
+# Maximum number of values per parameter: 3
+# Number of configurations: 6
+# ****************************************************
+tipo,pesos,busqueda,numeracion,conexas,fuertemente_conexas,ciclos,prim,kruskal,camino_minimo
+no_dirigido,false,profundidad,false,false,false,true,false,false,false
+dirigido,true,anchura,true,false,false,false,false,false,false
+no_dirigido,true,ninguna,false,false,false,false,true,true,false
+no_dirigido,true,profundidad,true,true,false,true,false,false,false
+dirigido,true,profundidad,false,false,true,true,false,false,false
+dirigido,true,ninguna,false,false,false,false,false,false,true

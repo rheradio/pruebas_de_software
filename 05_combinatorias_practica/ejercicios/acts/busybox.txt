@@ -1,0 +1,16 @@
+[System]
+Name: busybox
+
+[Parameter]
+STATIC (boolean): true, false
+PIE (boolean): true, false
+FEATURE_PREFER_APPLETS (boolean): true, false
+BUILD_LIBBUSYBOX (boolean): true, false
+FEATURE_INDIVIDUAL (boolean): true, false
+FEATURE_SHARED_BUSYBOX (boolean): true, false
+
+[Constraint]
+PIE => !STATIC
+BUILD_LIBBUSYBOX => !FEATURE_PREFER_APPLETS && !PIE && !STATIC
+FEATURE_INDIVIDUAL => BUILD_LIBBUSYBOX
+FEATURE_SHARED_BUSYBOX => BUILD_LIBBUSYBOX

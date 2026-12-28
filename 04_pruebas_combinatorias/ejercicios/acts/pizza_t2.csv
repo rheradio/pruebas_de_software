@@ -1,0 +1,19 @@
+# ACTS Test Suite Generation: Sun Dec 27 16:11:14 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 2
+# Number of parameters: 5
+# Maximum number of values per parameter: 3
+# Number of configurations: 10
+# ****************************************************
+tipo,tomate,pimiento,champis,mozzarella
+margarita,true,false,false,true
+vegetal,true,true,true,false
+vegetal,false,false,true,true
+al_gusto,true,true,false,false
+al_gusto,false,false,true,true
+vegetal,false,true,false,true
+margarita,true,true,false,true
+margarita,true,false,true,true
+al_gusto,true,false,true,false
+al_gusto,false,true,true,false

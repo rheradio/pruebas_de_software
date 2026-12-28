@@ -1,0 +1,16 @@
+# ACTS Test Suite Generation: Sun Dec 27 19:18:50 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 2
+# Number of parameters: 6
+# Maximum number of values per parameter: 2
+# Number of configurations: 7
+# ****************************************************
+STATIC,PIE,FEATURE_PREFER_APPLETS,BUILD_LIBBUSYBOX,FEATURE_INDIVIDUAL,FEATURE_SHARED_BUSYBOX
+true,false,false,false,false,false
+false,true,true,false,false,false
+false,false,false,true,true,true
+true,false,true,false,false,false
+false,true,false,false,false,false
+false,false,false,true,false,true
+false,false,false,true,true,false

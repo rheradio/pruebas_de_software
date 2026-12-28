@@ -1,0 +1,13 @@
+[System]
+Name: taller
+
+[Parameter]
+sistema (enum): windows, macos, linux
+pedidos (enum): fichero, mysql, postgresql
+impresora (enum): laser, termica
+conexion (enum): usb, red
+procesador (enum): intel, arm
+
+[Relation]
+R1: (sistema, pedidos, impresora, conexion, procesador, 2)
+R2: (impresora, conexion, procesador, 3)

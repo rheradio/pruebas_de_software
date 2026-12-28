@@ -1,0 +1,9 @@
+[System]
+Name: etiquetas
+
+[Parameter]
+longitud (int): 1, 25, 30
+tipografia (enum): recta, cursiva, redonda, infantil
+color (enum): blanco, negro
+icono (boolean): true, false
+cantidad (int): 48, 96

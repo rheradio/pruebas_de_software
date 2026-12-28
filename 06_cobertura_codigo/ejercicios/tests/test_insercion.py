@@ -1,0 +1,9 @@
+import pytest
+from codigo_a_probar.insercion import ordena
+
+@pytest.mark.parametrize("valores, esperado", [
+    ([1, 2, 3], [1, 2, 3]),
+    ([1, 4, 3], [1, 3, 4]),
+])
+def test_ordena(valores, esperado):
+    assert ordena(valores) == esperado

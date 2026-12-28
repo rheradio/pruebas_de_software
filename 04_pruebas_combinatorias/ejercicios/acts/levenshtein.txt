@@ -1,0 +1,11 @@
+[System]
+Name: levenshtein
+
+[Parameter]
+c1 (enum): vacia, no_vacia
+c2 (enum): vacia, no_vacia
+iguales (boolean): true, false
+
+[Constraint]
+iguales = true => ((c1 = "vacia" && c2 = "vacia") || (c1 = "no_vacia" && c2 = "no_vacia"))
+iguales = false => !(c1 = "vacia" && c2 = "vacia")

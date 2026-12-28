@@ -1,0 +1,21 @@
+# ACTS Test Suite Generation: Mon Dec 28 10:47:29 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 2
+# Number of parameters: 6
+# Maximum number of values per parameter: 4
+# Number of configurations: 12
+# ****************************************************
+modo_oscuro,avisos,letra_grande,ahorro_datos,desbloqueo,tarjeta
+false,false,false,false,huella,credito
+true,true,true,true,huella,debito
+false,true,false,true,huella,ninguna
+true,false,true,false,cara,credito
+false,true,false,false,cara,debito
+true,false,true,true,cara,ninguna
+false,true,true,true,pin,credito
+true,false,false,false,pin,debito
+false,false,true,false,pin,ninguna
+false,true,true,true,ninguno,credito
+true,false,false,false,ninguno,debito
+false,false,true,false,ninguno,ninguna

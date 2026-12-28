@@ -1,0 +1,21 @@
+[System]
+Name: pizza
+
+[Parameter]
+tipo (enum): margarita, vegetal, al_gusto
+tomate (boolean): true, false
+pimiento (boolean): true, false
+champis (boolean): true, false
+mozzarella (boolean): true, false
+
+[Constraint]
+-- Como mínimo, dos ingredientes: en cada trío hay, al menos, uno
+tomate = true || pimiento = true || champis = true
+tomate = true || pimiento = true || mozzarella = true
+tomate = true || champis = true || mozzarella = true
+pimiento = true || champis = true || mozzarella = true
+-- Como máximo, tres ingredientes
+!(tomate = true && pimiento = true && champis = true && mozzarella = true)
+-- Reglas de cada tipo de pizza
+tipo = "margarita" => (tomate = true && mozzarella = true)
+tipo = "vegetal" => (pimiento = true || champis = true)

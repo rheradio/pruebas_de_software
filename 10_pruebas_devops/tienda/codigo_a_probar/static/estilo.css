@@ -1,0 +1,11 @@
+body { font-family: sans-serif; color: #51546B; max-width: 30rem; margin: 2rem auto; }
+h1 { font-size: 1.2rem; color: white; background: #3C74EB; padding: 0.8rem; border-radius: 0.4rem; }
+form { display: grid; grid-template-columns: 7rem 1fr; gap: 0.8rem; align-items: center; }
+input, select { font: inherit; padding: 0.3rem; }
+input[type="checkbox"] { justify-self: start; }
+button { grid-column: 1 / 3; font: inherit; padding: 0.6rem; color: white; background: #3C74EB; border: 0; border-radius: 0.4rem; }
+.aviso { color: #EA2A31; font-weight: bold; }
+.etiqueta { padding: 0.6rem 1rem; border: 1px solid #51546B; border-radius: 0.4rem; font-size: 1.3rem; }
+.negro { color: white; background: black; }
+.blanco { color: black; background: white; }
+.cursiva { font-style: italic; }

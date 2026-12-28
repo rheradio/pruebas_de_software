@@ -1,0 +1,7 @@
+longitud: 1, 25, 30
+tipografia: recta, cursiva, redonda, infantil
+color: blanco, negro
+icono: true, false
+cantidad: 48, 96
+
+IF [icono] = "true" THEN [longitud] <= 25;

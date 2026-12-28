@@ -1,0 +1,27 @@
+# ACTS Test Suite Generation: Sun Dec 27 19:10:12 CET 2026
+#  * represents don't care value 
+
+# Degree of interaction coverage: 3
+# Number of parameters: 5
+# Maximum number of values per parameter: 3
+# Number of configurations: 18
+# ****************************************************
+sistema,pedidos,impresora,conexion,procesador
+windows,fichero,laser,usb,intel
+windows,fichero,termica,red,arm
+windows,mysql,laser,red,intel
+windows,mysql,termica,usb,arm
+windows,postgresql,laser,usb,arm
+windows,postgresql,termica,red,intel
+macos,fichero,laser,red,arm
+macos,fichero,termica,usb,intel
+macos,mysql,laser,usb,intel
+macos,mysql,termica,red,arm
+macos,postgresql,laser,red,intel
+macos,postgresql,termica,usb,arm
+linux,fichero,laser,usb,arm
+linux,fichero,termica,red,intel
+linux,mysql,laser,red,arm
+linux,mysql,termica,usb,intel
+linux,postgresql,laser,usb,intel
+linux,postgresql,termica,red,arm

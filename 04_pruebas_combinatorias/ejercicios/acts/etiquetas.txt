@@ -1,0 +1,14 @@
+[System]
+Name: etiquetas
+
+[Parameter]
+texto (enum): t1, t20, t25, t30, enie, tilde
+tipografia (enum): recta, cursiva, redonda, infantil
+color (enum): blanco, negro
+icono (boolean): true, false
+cantidad (int): 48, 96
+
+[Constraint]
+icono = true => texto != "t30"
+tipografia = "redonda" => texto != "t30"
+(tipografia = "redonda" && icono = true) => texto != "t25"

@@ -1,0 +1,14 @@
+[System]
+Name: tienda
+
+[Parameter]
+envio (enum): propio, mensajeria
+tarjeta (boolean): true, false
+transferencia (boolean): true, false
+movil (boolean): true, false
+vista_previa (enum): ninguna, plana, tres_d
+cupones (boolean): true, false
+
+[Constraint]
+tarjeta || transferencia || movil
+cupones => tarjeta

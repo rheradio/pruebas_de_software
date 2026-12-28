@@ -1,0 +1,8 @@
+[System]
+Name: pago
+
+[Parameter]
+pago (enum): tarjeta, transferencia, movil
+envio (enum): domicilio, recogida
+regalo (boolean): true, false
+factura (boolean): true, false
