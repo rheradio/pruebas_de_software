@@ -1,4 +1,4 @@
-# Tema 2. Pruebas de unidades con pytest
+# Tema 2. Pruebas unitarias con pytest
 
 ## Ejemplos
 

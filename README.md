@@ -18,7 +18,7 @@ Los dos se organizan igual:
 | Carpeta | Tema |
 |---|---|
 | [`01_fundamentos`](01_fundamentos) | 1. Fundamentos de las pruebas de software |
-| [`02_pruebas_unidades`](02_pruebas_unidades) | 2. Pruebas de unidades con pytest |
+| [`02_pruebas_unitarias`](02_pruebas_unitarias) | 2. Pruebas unitarias con pytest |
 | [`03_valores_prueba`](03_valores_prueba) | 3. Valores de prueba |
 | [`04_pruebas_combinatorias`](04_pruebas_combinatorias) | 4. Pruebas combinatorias |
 | [`05_combinatorias_practica`](05_combinatorias_practica) | 5. Pruebas combinatorias en la práctica |
@@ -66,11 +66,7 @@ Para terminar, compruebe la versión con la misma orden del principio.
    pip install -r requirements.txt
    ```
 
-   Esta orden instala todas las librerías del libro (véase la tabla siguiente). Las pruebas de los Temas 9 y 10 que utilizan un navegador necesitan, además, descargarlo:
-
-   ```
-   playwright install chromium
-   ```
+   Esta orden instala todas las librerías del libro (véase la tabla siguiente).
 
 4. Entre en un proyecto y ejecute sus pruebas:
 
@@ -99,7 +95,7 @@ El fichero `requirements.txt` contiene las versiones con las que se han obtenido
 | hypothesis | Pruebas basadas en propiedades | 8 y 10 | `pip install hypothesis` |
 | flask | Crear las aplicaciones web que se prueban | 8, 9 y 10 | `pip install flask` |
 | requests | Enviar peticiones a una API | 9 | `pip install requests` |
-| pytest-playwright | Probar desde el navegador | 9 y 10 | `pip install pytest-playwright` y `playwright install chromium` |
+| pytest-playwright | Probar desde el navegador | 9 y 10 | `pip install pytest-playwright` |
 | pytest-testmon | Elegir las pruebas que afecta un cambio | 10 | `pip install pytest-testmon` |
 | ruff | Analizar el código sin ejecutarlo | 10 | `pip install ruff` |
 | pip-audit | Buscar vulnerabilidades en las librerías | 10 | `pip install pip-audit` |
