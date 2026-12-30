@@ -63,5 +63,5 @@ Los ficheros están en la carpeta [`ejercicios`](ejercicios). Contienen los prog
 ## Notas
 
 - `test_inestables.py` es inestable a propósito. Ejecútelo varias veces.
-- Para comprobar cómo elige las pruebas pytest-testmon, copie `solucion/precios.py` en `codigo_a_probar/precios.py`, desde la carpeta `tienda`, y ejecute `pytest --testmon --ignore=tests/test_navegador.py`. Recupere después la versión original con `git checkout codigo_a_probar/precios.py` y repita la orden: solo se ejecutan nueve pruebas. Con la opción `-m`, pytest-testmon no elige.
+- Para comprobar cómo elige las pruebas pytest-testmon, copie `solucion/precios.py` en `codigo_a_probar/precios.py`, desde la carpeta `tienda`, y ejecute `pytest --testmon --ignore=tests/test_navegador.py`. Recupere después la versión original con `git checkout codigo_a_probar/precios.py` y repita el comando: solo se ejecutan nueve pruebas. Con la opción `-m`, pytest-testmon no elige.
 - pytest-randomly no figura en `requirements.txt`, porque cambia el orden de todas las pruebas en cuanto se instala. Para probarlo, ejecute `pip install pytest-randomly`, y para desactivarlo, `pytest -p no:randomly`.

@@ -45,10 +45,10 @@ Se necesita Python 3.12 o una versión posterior. Es gratuito. Para saber si ya 
 Si aparece un error o una versión anterior, instálelo:
 
 - **Windows.** Descargue el instalador (*Python install manager*) de [python.org/downloads](https://www.python.org/downloads/) y ábralo, o instálelo desde la [Microsoft Store](https://apps.microsoft.com/detail/9NQ7512CXL7T). Después, abra un terminal nuevo y escriba `python`. Para salir de Python, escriba `exit()`.
-- **Ubuntu.** Python suele venir instalado, pero la orden se llama `python3`. Si falta algo, escriba `sudo apt install python3 python3-venv python3-pip`.
-- **macOS.** Descargue el instalador de [python.org/downloads](https://www.python.org/downloads/), ábralo y siga los pasos. La orden también se llama `python3`.
+- **Ubuntu.** Python suele venir instalado, pero el comando se llama `python3`. Si falta algo, escriba `sudo apt install python3 python3-venv python3-pip`.
+- **macOS.** Descargue el instalador de [python.org/downloads](https://www.python.org/downloads/), ábralo y siga los pasos. El comando también se llama `python3`.
 
-Para terminar, compruebe la versión con la misma orden del principio.
+Para terminar, compruebe la versión con el mismo comando del principio.
 
 ## Puesta en marcha
 
@@ -67,13 +67,13 @@ Para terminar, compruebe la versión con la misma orden del principio.
    .venv\Scripts\activate
    ```
 
-   Cuando está activado, `(.venv)` aparece al principio de la línea. Si Windows responde que la ejecución de scripts está deshabilitada en el sistema, escriba esta orden, que solo hace falta una vez, y repita la activación:
+   Cuando está activado, `(.venv)` aparece al principio de la línea. Si Windows responde que la ejecución de scripts está deshabilitada en el sistema, escriba este comando, que solo hace falta una vez, y repita la activación:
 
    ```
    Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
    ```
 
-   En Ubuntu y macOS, las dos órdenes son:
+   En Ubuntu y macOS, los dos comandos son:
 
    ```
    python3 -m venv .venv
@@ -88,7 +88,7 @@ Para terminar, compruebe la versión con la misma orden del principio.
    pip install -r requirements.txt
    ```
 
-   Esta orden instala todas las librerías del libro (véase la tabla siguiente).
+   Este comando instala todas las librerías del libro (véase la tabla siguiente).
 
 5. Entre en un proyecto y ejecute sus pruebas:
 
@@ -97,7 +97,7 @@ Para terminar, compruebe la versión con la misma orden del principio.
    pytest tests/test_etiquetas.py
    ```
 
-   Windows admite las dos barras, `/` y `\`, en estas órdenes, de modo que son iguales en todos los sistemas.
+   Windows admite las dos barras, `/` y `\`, en estos comandos, de modo que son iguales en todos los sistemas.
 
 Ejecute `pytest` siempre dentro de `ejemplos` o de `ejercicios` (o de `tienda`, en el Tema 10), no desde la carpeta principal: cada una es un proyecto distinto y usa los mismos nombres de carpeta.
 
@@ -105,7 +105,7 @@ El entorno virtual se activa cada vez que se abre un terminal (segunda línea de
 
 ## Librerías
 
-El fichero `requirements.txt` contiene las versiones con las que se han obtenido los resultados del libro, con Python 3.12. Para utilizar una sola librería en otro proyecto, active su entorno virtual y escriba la orden de la tabla.
+El fichero `requirements.txt` contiene las versiones con las que se han obtenido los resultados del libro, con Python 3.12. Para utilizar una sola librería en otro proyecto, active su entorno virtual y escriba el comando de la tabla.
 
 | Librería | Para qué se utiliza | Temas | Instalación |
 |---|---|---|---|

@@ -32,10 +32,10 @@ def analiza(proyecto, modulo, pruebas):
     with tempfile.TemporaryDirectory() as carpeta:
         copia = Path(carpeta) / "proyecto"
         shutil.copytree(CODIGO / proyecto, copia)
-        orden = [sys.executable, "-m", "pytest", *[f"tests/{prueba}.py" for prueba in pruebas],
+        comando = [sys.executable, "-m", "pytest", *[f"tests/{prueba}.py" for prueba in pruebas],
                  "--gremlins", f"--gremlin-targets=codigo_a_probar/{modulo}.py",
                  "--gremlin-report=json", "--gremlin-parallel"]
-        subprocess.run(orden, cwd=copia, capture_output=True)
+        subprocess.run(comando, cwd=copia, capture_output=True)
         informe = (copia / "coverage/gremlins/gremlins.json").read_text(encoding="utf-8")
         return json.loads(informe)["summary"]
 
