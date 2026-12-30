@@ -18,7 +18,7 @@ Los dos se organizan igual:
 | Carpeta | Tema |
 |---|---|
 | [`01_fundamentos`](01_fundamentos) | 1. Fundamentos de las pruebas de software |
-| [`02_pruebas_unitarias`](02_pruebas_unitarias) | 2. Pruebas unitarias con pytest |
+| [`02_pruebas_unitarias`](02_pruebas_unitarias) | 2. Codificación de pruebas unitarias con pytest |
 | [`03_valores_prueba`](03_valores_prueba) | 3. Valores de prueba |
 | [`04_pruebas_combinatorias`](04_pruebas_combinatorias) | 4. Pruebas combinatorias |
 | [`05_combinatorias_practica`](05_combinatorias_practica) | 5. Pruebas combinatorias en la práctica |
@@ -34,11 +34,19 @@ El fichero `README.md` de cada carpeta indica a qué listado del libro correspon
 
 ## Instalar Python
 
-Se necesita Python 3.12 o una versión posterior. Es gratuito. Para saber si ya está instalado, abra un terminal y escriba `python --version` (en macOS y Linux, `python3 --version`). Si aparece un error o una versión anterior, siga las instrucciones de su sistema operativo:
+Las instrucciones están pensadas para Windows. Lo que cambia en Ubuntu y en macOS se indica al final de cada apartado.
+
+Se necesita Python 3.12 o una versión posterior. Es gratuito. Para saber si ya está instalado, abra un terminal (menú Inicio > **Terminal**) y escriba:
+
+   ```
+   python --version
+   ```
+
+Si aparece un error o una versión anterior, instálelo:
 
 - **Windows.** Descargue el instalador (*Python install manager*) de [python.org/downloads](https://www.python.org/downloads/) y ábralo, o instálelo desde la [Microsoft Store](https://apps.microsoft.com/detail/9NQ7512CXL7T). Después, abra un terminal nuevo y escriba `python`. Para salir de Python, escriba `exit()`.
-- **macOS.** Descargue el instalador de [python.org/downloads](https://www.python.org/downloads/), ábralo y siga los pasos.
-- **Linux.** Python suele venir instalado. En Ubuntu y Debian, si falta algo, escriba `sudo apt install python3 python3-venv python3-pip`.
+- **Ubuntu.** Python suele venir instalado, pero la orden se llama `python3`. Si falta algo, escriba `sudo apt install python3 python3-venv python3-pip`.
+- **macOS.** Descargue el instalador de [python.org/downloads](https://www.python.org/downloads/), ábralo y siga los pasos. La orden también se llama `python3`.
 
 Para terminar, compruebe la versión con la misma orden del principio.
 
@@ -50,17 +58,31 @@ Para terminar, compruebe la versión con la misma orden del principio.
    git clone https://github.com/rheradio/pruebas_de_software.git
    ```
 
-2. Desde la carpeta descargada, cree un entorno virtual y actívelo:
+2. Abra un terminal en la carpeta descargada. En Windows 11, ábrala en el Explorador de archivos, pulse con el botón derecho en una zona vacía y elija **Abrir en Terminal**. Compruebe que es la carpeta que contiene `requirements.txt`.
+
+3. Cree un entorno virtual y actívelo:
 
    ```
    python -m venv .venv
-   .venv\Scripts\activate        (Windows)
-   source .venv/bin/activate     (macOS y Linux)
+   .venv\Scripts\activate
    ```
 
-   En macOS y Linux, si no se reconoce la orden `python`, escriba `python3` en la primera línea. Con el entorno activado, `python` funciona en todos los sistemas.
+   Cuando está activado, `(.venv)` aparece al principio de la línea. Si Windows responde que la ejecución de scripts está deshabilitada en el sistema, escriba esta orden, que solo hace falta una vez, y repita la activación:
 
-3. Instale las librerías:
+   ```
+   Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+   ```
+
+   En Ubuntu y macOS, las dos órdenes son:
+
+   ```
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+   Con el entorno activado, `python` funciona en todos los sistemas.
+
+4. Instale las librerías:
 
    ```
    pip install -r requirements.txt
@@ -68,16 +90,18 @@ Para terminar, compruebe la versión con la misma orden del principio.
 
    Esta orden instala todas las librerías del libro (véase la tabla siguiente).
 
-4. Entre en un proyecto y ejecute sus pruebas:
+5. Entre en un proyecto y ejecute sus pruebas:
 
    ```
    cd 04_pruebas_combinatorias/ejemplos
    pytest tests/test_etiquetas.py
    ```
 
+   Windows admite las dos barras, `/` y `\`, en estas órdenes, de modo que son iguales en todos los sistemas.
+
 Ejecute `pytest` siempre dentro de `ejemplos` o de `ejercicios` (o de `tienda`, en el Tema 10), no desde la carpeta principal: cada una es un proyecto distinto y usa los mismos nombres de carpeta.
 
-El entorno virtual se activa cada vez que se abre un terminal (segunda línea del paso 2).
+El entorno virtual se activa cada vez que se abre un terminal (segunda línea del paso 3).
 
 ## Librerías
 

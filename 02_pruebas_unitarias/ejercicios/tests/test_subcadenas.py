@@ -1,6 +1,7 @@
 from codigo_a_probar.subcadenas import subcadena_entre_marcas
 from pytest import mark
 
+@mark.timeout(1)
 @mark.parametrize(
     "cadena, inicio, fin, esperado",
     [

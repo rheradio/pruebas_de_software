@@ -41,4 +41,4 @@ Los ficheros están en la carpeta [`ejercicios`](ejercicios). Contienen los prog
 
 ## Notas
 
-- `test_mcd_restas.py` contiene a propósito un bucle infinito, que pytest-timeout interrumpe al cabo de un segundo. En Windows se detiene toda la ejecución.
+- `test_mcd_restas.py` contiene a propósito un bucle infinito, que pytest-timeout interrumpe al cabo de un segundo. En Windows se detiene toda la ejecución. Para ejecutar las demás pruebas, escriba `pytest -k "not mcd_restas"`.
