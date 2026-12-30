@@ -16,7 +16,7 @@ Los ficheros están en la carpeta [`ejemplos`](ejemplos).
 | 2.8 | Funciones que leen los pedidos de un fichero y suman las etiquetas. | [`codigo_a_probar/pedidos.py`](ejemplos/codigo_a_probar/pedidos.py) |
 | 2.9 | Dos pruebas que utilizan la misma fixture. | [`tests/test_pedidos.py`](ejemplos/tests/test_pedidos.py) |
 | 2.10 | Función que extrae los fragmentos situados entre dos marcas. | [`codigo_a_probar/subcadenas.py`](ejemplos/codigo_a_probar/subcadenas.py) |
-| 2.11 | Dos pruebas, la segunda con un tiempo máximo de un segundo. | [`tests/test_subcadenas.py`](ejemplos/tests/test_subcadenas.py) |
+| 2.11 | Dos pruebas; la segunda tiene un límite de un segundo. | [`tests/test_subcadenas.py`](ejemplos/tests/test_subcadenas.py) |
 | 2.12 | Dos maneras de comprobar si un cupón sigue vigente. | [`codigo_a_probar/cupones.py`](ejemplos/codigo_a_probar/cupones.py) |
 | 2.13 | Una prueba que depende del reloj y dos que no. | [`tests/test_cupones.py`](ejemplos/tests/test_cupones.py) |
 | 2.14 | Función desarrollada en tres vueltas. | [`codigo_a_probar/precios.py`](ejemplos/codigo_a_probar/precios.py) |
