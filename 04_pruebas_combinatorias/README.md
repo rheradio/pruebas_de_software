@@ -14,7 +14,7 @@ Los ficheros están en la carpeta [`ejemplos`](ejemplos).
 | 4.6 | Prueba de las etiquetas con el juego generado por `ACTS`. | [`tests/test_etiquetas.py`](ejemplos/tests/test_etiquetas.py) |
 | 4.7 | Primera corrección de `crear_etiquetas`. | [`codigo_a_probar/etiquetas_v2.py`](ejemplos/codigo_a_probar/etiquetas_v2.py) |
 | 4.8 | Versión corregida de `crear_etiquetas`. | [`codigo_a_probar/etiquetas_corregida.py`](ejemplos/codigo_a_probar/etiquetas_corregida.py) |
-| 4.9 | El programa debe rechazar lo que las restricciones excluyen. | [`tests/test_etiquetas_corregida.py`](ejemplos/tests/test_etiquetas_corregida.py) |
+| 4.9 | El SUT debe rechazar lo que las restricciones excluyen. | [`tests/test_etiquetas_corregida.py`](ejemplos/tests/test_etiquetas_corregida.py) |
 | 4.10 | Control de acceso a un edificio. Contiene un defecto. | [`codigo_a_probar/acceso.py`](ejemplos/codigo_a_probar/acceso.py) |
 | 4.11 | Especificación de los accesos que se deben denegar. | [`acts/acceso_denegado.txt`](ejemplos/acts/acceso_denegado.txt) |
 | 4.12 | Pruebas de los accesos que se deben permitir. | [`tests/test_acceso.py`](ejemplos/tests/test_acceso.py) |

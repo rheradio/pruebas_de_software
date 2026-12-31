@@ -6,7 +6,7 @@ Los ficheros están en la carpeta [`ejemplos`](ejemplos).
 
 | Listado | Contenido | Fichero |
 |---|---|---|
-| 1.1 | Función que decide si un año es bisiesto. Se equivoca con 1900. | [`codigo_a_probar/fechas.py`](ejemplos/codigo_a_probar/fechas.py) |
+| 1.1 | Función que decide si un año es bisiesto. También falla con 1900. | [`codigo_a_probar/fechas.py`](ejemplos/codigo_a_probar/fechas.py) |
 | 1.2 | Prueba de la función con tres años. | [`probar_bisiestos.py`](ejemplos/probar_bisiestos.py) |
 | 1.3 | Comparación con la función de Python, que actúa como oráculo. | [`comparar_bisiestos.py`](ejemplos/comparar_bisiestos.py) |
 

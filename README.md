@@ -42,7 +42,7 @@ Se necesita Python 3.12 o una versión posterior. Es gratuito. Para saber si ya 
    python --version
    ```
 
-Si aparece un error o una versión anterior, instálelo:
+Si no aparece el número de versión, o es una versión anterior, instálelo:
 
 - **Windows.** Descargue el instalador (*Python install manager*) de [python.org/downloads](https://www.python.org/downloads/) y ábralo, o instálelo desde la [Microsoft Store](https://apps.microsoft.com/detail/9NQ7512CXL7T). Después, abra un terminal nuevo y escriba `python`. Para salir de Python, escriba `exit()`.
 - **Ubuntu.** Python suele venir instalado, pero el comando se llama `python3`. Si falta algo, escriba `sudo apt install python3 python3-venv python3-pip`.
@@ -141,7 +141,7 @@ Los juegos de pruebas ya están generados en las carpetas `acts`, de modo que AC
    java -version
    ```
 
-   Si aparece un error en lugar del número de versión, descárguelo gratuitamente de la página de [Adoptium](https://adoptium.net/es/) e instálelo. Sirve cualquier versión reciente.
+   Si no aparece el número de versión, descárguelo gratuitamente de la página de [Adoptium](https://adoptium.net/es/) e instálelo. Sirve cualquier versión reciente.
 
 2. Solicite ACTS en la [página del NIST](https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software/downloadable-tools) y copie el fichero `.jar` en la carpeta `acts`.
 3. Desde esa carpeta, escriba, por ejemplo:

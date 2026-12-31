@@ -15,7 +15,7 @@ GitHub solo lee la carpeta `.github` si está en la raíz del repositorio, por l
 2. Copie en él el contenido de esta carpeta, incluida `.github`, que algunos sistemas ocultan.
 3. Envíe los ficheros: `git add .`, `git commit -m "Tienda"` y `git push`.
 4. Abra la pestaña *Actions*. El proceso `pruebas` se detiene en las pruebas rápidas, porque `codigo_a_probar/precios.py` contiene la regresión de la Sección 10.3.
-5. Copie `solucion/precios.py` en `codigo_a_probar/precios.py` y envíe el cambio. El proceso termina sin errores.
+5. Copie `solucion/precios.py` en `codigo_a_probar/precios.py` y envíe el cambio. El proceso termina con éxito.
 
 Para ejecutar `noche.yml` sin esperar a la madrugada, añada una línea con `workflow_dispatch:` debajo de `on:`, a la misma altura que `schedule:`. Aparecerá el botón *Run workflow*.
 

@@ -16,7 +16,7 @@ Al ejecutar las pruebas, este es el resultado previsto:
 |---|---|---|
 | [`test_envio.py`](ejemplos/tests/test_envio.py) | 3 superadas | Recorren todas las ramas, pero solo detectan 3 de los 6 mutantes |
 | [`test_envio_limites.py`](ejemplos/tests/test_envio_limites.py) | 5 superadas | Con los dos valores límite se detectan los 6 |
-| [`test_fechas.py`](ejemplos/tests/test_fechas.py) | 2 superadas | Detectan los 5 mutantes de un programa que se equivoca con años como 1900 |
+| [`test_fechas.py`](ejemplos/tests/test_fechas.py) | 2 superadas | Detectan los 5 mutantes de un programa que falla con años como 1900 |
 | [`test_mas_caro.py`](ejemplos/tests/test_mas_caro.py) | 1 superada | El mutante equivalente está marcado en el programa |
 | [`test_socios.py`](ejemplos/tests/test_socios.py) | 3 superadas | Las tres pruebas de la tienda: 5 de 9 mutantes |
 | [`test_socios_mcdc.py`](ejemplos/tests/test_socios_mcdc.py) | 4 superadas | MC/DC, con importes de 20 € y 60 €: 6 de 9 mutantes |
