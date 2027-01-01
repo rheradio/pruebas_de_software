@@ -52,13 +52,24 @@ Para terminar, compruebe la versión con el mismo comando del principio.
 
 ## Puesta en marcha
 
-1. Descargue el [repositorio](https://github.com/rheradio/pruebas_de_software) (**Code** > **Download ZIP**) y descomprímalo, o clónelo:
+1. Guarde el código en la carpeta `C:\pruebas_de_software`, que es la que se utiliza en las explicaciones. Hay dos formas de hacerlo:
+
+   - Descargue el [repositorio](https://github.com/rheradio/pruebas_de_software) (**Code** > **Download ZIP**), descomprímalo y copie su contenido en esa carpeta, de modo que `requirements.txt` quede directamente dentro de ella.
+   - Clónelo con git:
+
+     ```
+     git clone https://github.com/rheradio/pruebas_de_software.git C:\pruebas_de_software
+     ```
+
+   En Ubuntu y macOS, puede guardarlo en `~/pruebas_de_software`.
+
+2. Abra PowerShell como administrador: en el menú Inicio de Windows 11, escriba `powershell` y seleccione **Ejecutar como administrador**. Después, entre en la carpeta:
 
    ```
-   git clone https://github.com/rheradio/pruebas_de_software.git
+   cd C:\pruebas_de_software
    ```
 
-2. Abra un terminal en la carpeta descargada. En Windows 11, ábrala en el Explorador de archivos, pulse con el botón derecho en una zona vacía y elija **Abrir en Terminal**. Compruebe que es la carpeta que contiene `requirements.txt`.
+   Los permisos de administrador son una precaución: en algunos equipos, solo un administrador puede escribir fuera de la carpeta del usuario. Para ejecutar después las pruebas basta un terminal normal: abra la carpeta en el Explorador de archivos, pulse con el botón derecho en una zona vacía y elija **Abrir en Terminal**. En Ubuntu y macOS no hacen falta esos permisos.
 
 3. Cree un entorno virtual y actívelo:
 
@@ -90,14 +101,14 @@ Para terminar, compruebe la versión con el mismo comando del principio.
 
    Este comando instala todas las librerías del libro (véase la tabla siguiente).
 
-5. Entre en un proyecto y ejecute sus pruebas:
+5. Desde `C:\pruebas_de_software`, entre en un proyecto y ejecute sus pruebas:
 
    ```
-   cd 04_pruebas_combinatorias/ejemplos
+   cd 04_pruebas_combinatorias\ejemplos
    pytest tests/test_etiquetas.py
    ```
 
-   Windows admite las dos barras, `/` y `\`, en estos comandos, de modo que son iguales en todos los sistemas.
+   Windows separa las carpetas con `\`. En Ubuntu y macOS, el primer comando es `cd 04_pruebas_combinatorias/ejemplos`. El segundo no cambia, porque pytest admite la barra `/` en todos los sistemas.
 
 Ejecute `pytest` siempre dentro de `ejemplos` o de `ejercicios` (o de `tienda`, en el Tema 10), no desde la carpeta principal: cada una es un proyecto distinto y usa los mismos nombres de carpeta.
 

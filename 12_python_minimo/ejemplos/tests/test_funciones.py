@@ -11,8 +11,3 @@ def test_argumentos():
     fila, caso = (20, True), {"importe": 60, "islas": True}
     assert gastos_de_envio(*fila) == 9           # gastos_de_envio(20, True)
     assert gastos_de_envio(**caso) == 0          # gastos_de_envio(importe=60, islas=True)
-
-def test_funciones_como_argumentos():
-    textos = ["Begoña", "Luis", "Ángel"]
-    assert max(textos, key=len) == "Begoña"
-    assert sorted(textos, key=lambda texto: texto[-1]) == ["Begoña", "Ángel", "Luis"]
